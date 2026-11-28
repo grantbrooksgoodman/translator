@@ -51,7 +51,7 @@ Translator has no external dependencies.
 
 ## Installation
 
-Translator is distributed as a Swift package. Add it to your project using [Swift Package Manager](https://docs.swift.org/swiftpm/documentation/packagemanagerdocs/).
+Translator is distributed as a Swift package. Add it to your project using [Swift Package Manager](https://docs.swift.org/latest/documentation/packagemanagerdocs/).
 
 ---
 

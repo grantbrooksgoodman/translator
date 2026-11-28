@@ -1,5 +1,5 @@
 //
-//  TranslationService+PrewarmExtensions.swift
+//  TranslationService+PublicExtensions.swift
 //
 //  Created by Grant Brooks Goodman.
 //  Copyright © NEOTechnica Corporation. All rights reserved.
