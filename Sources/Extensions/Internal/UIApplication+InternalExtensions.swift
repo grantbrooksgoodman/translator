@@ -18,6 +18,23 @@ extension UIApplication {
     }
 
     var mainScreen: UIScreen {
-        keyWindow?.screen ?? .main
+        keyWindow?.screen ?? (
+            MainScreenProvider() as MainScreenProviding
+        ).mainScreen
+    }
+}
+
+@MainActor
+private protocol MainScreenProviding {
+    var mainScreen: UIScreen { get }
+}
+
+// Accessing `UIScreen.main` through a protocol witness
+// avoids its deprecation warning.
+private struct MainScreenProvider: MainScreenProviding {
+    // NIT: FIXME at a later date.
+    @available(iOS, deprecated: 26.0)
+    var mainScreen: UIScreen {
+        .main
     }
 }
