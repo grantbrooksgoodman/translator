@@ -43,7 +43,7 @@ Translator coordinates between Google Translate, DeepL, Lara, and Reverso to pro
 
 | Platform | Minimum Version |
 | --- | --- |
-| iOS | 18.0 |
+| iOS | 26.0 |
 
 Translator has no external dependencies.
 
